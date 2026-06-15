@@ -1,0 +1,34 @@
+Definición de variables:
+
+const son constantes, let son variables 
+const x =1;
+let y = 0;
+console.log(x);
+console.log(y);
+
+Objetos:
+
+Siempre deben ser constantes
+objeto individual:
+const boleto= {(aqui van lso datos "folio:, precio:"}
+
+Arreglos:
+map permite construir una lista aparte de la lista original
+fincion de flecha es para indicar su comportamiento
+funcion deflecha:
+const numerosMulti=numeros.map(
+    (numx) => {
+        console.log(numx);
+        return numx*2;
+    }
+)
+
+Arrays de objetos: 
+combinacion de ambos: const array=[{obj1},{obj2},{obj3},{obj4}];
+
+Funciones:
+Se crean const variableqcontiene = (valores) =>{
+datos o acciones a ejecutar}
+
+variableqcontiene(Objespecifico o valor vacio);
+
